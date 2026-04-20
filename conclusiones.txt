@@ -1,0 +1,11 @@
+=============================================================================
+                              Conclusiones / beneficios
+=============================================================================
+1. Este proyecto se ha implementado o automatizado con el patron de diseño
+   Screeplay, el cual ofrece varias ventajas como una alta escalabilidad y tambien
+   la oportunidad de tener reportes en vivo.
+2. La combinación entre Cucumber + Screenplay garantizan pruebas automatizadas con
+   alta calidad a la hora de realizar regresión
+3. Adicional una vez creado el script Automatizado se puede realizar pruebas
+         de regresión mucho mas rápido en el front.
+4. Se reduce el tiempo y escenarios de pruebas por estar automatizados ciertos casos
